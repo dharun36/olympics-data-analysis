@@ -156,5 +156,3 @@ This project is available for educational and analytical purposes.
 For questions or feedback, please open an issue in the GitHub repository.
 
 ---
-
-Made with Power BI
